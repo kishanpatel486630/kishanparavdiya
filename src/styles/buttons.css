@@ -1,0 +1,59 @@
+/* The label and arrow share one hit target and move together. */
+.cta, .footer-contact, .article-action {
+  --action-size: clamp(44px, 3.3vw, 64px);
+  --action-fill: var(--button-background);
+  --action-hover: var(--button-hover);
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  color: white;
+  background: transparent;
+  transition: transform .25s ease;
+}
+.footer-contact {
+  --action-fill: white;
+  --action-hover: #e8edf7;
+  color: #111;
+}
+.article-action { --action-size: 44px; }
+:is(.cta, .footer-contact, .article-action) > span {
+  display: grid;
+  place-items: center;
+  height: var(--action-size);
+  padding-inline: clamp(1.2rem, 2.2vw, 2.7rem);
+  border-radius: 999px;
+  background: var(--action-fill);
+  transition: background-color .25s ease;
+}
+:is(.cta, .footer-contact, .article-action) > span:last-child {
+  width: var(--action-size);
+  padding: 0;
+}
+.cta:is(:hover, :focus-visible) { background: transparent; }
+:is(.cta, .footer-contact):not(:disabled):is(:hover, :focus-visible) > span,
+.article-card:is(:hover, :focus-visible) .article-action > span {
+  background: var(--action-hover);
+}
+.cta:disabled { opacity: .65; cursor: wait; }
+.all-projects { text-decoration: none; }
+.feedback-controls button, .article-dialog button, .menu-toggle, .close {
+  transition: background-color .25s ease, transform .25s ease;
+}
+:is(.feedback-controls button, .article-dialog button, .menu-toggle, .close):is(:hover, :focus-visible) {
+  background-color: var(--button-hover);
+}
+.portfolio-filters button:not([aria-pressed="true"]):is(:hover, :focus-visible),
+.collaboration-faq__item button:is(:hover, :focus-visible) {
+  background-color: #e5e9f2;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.cta, .footer-contact, .feedback-controls button, .article-dialog button, .menu-toggle, .close):not(:disabled):is(:hover, :focus-visible),
+  .article-card:is(:hover, :focus-visible) .article-action { transform: translateY(-3px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cta:hover { transform: none; }
+}
+.cta:disabled:hover { transform: none; }

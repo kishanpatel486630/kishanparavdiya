@@ -1,0 +1,26 @@
+﻿.latest-articles {padding:clamp(2rem,5vw,6rem) var(--portfolio-gutter) clamp(4rem,8vw,9rem);text-align:center;color:#242321;background:var(--portfolio-paper)}
+.latest-articles > span {color:#514d49}
+.latest-articles h2 {font-size:clamp(2.25rem,3.5vw,4.2rem);line-height:1.05;margin:1.2rem 0 clamp(2rem,4.5vw,5rem)}
+.articles-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,1.5vw,2rem)}
+.article-card {display:block;padding:.8rem;background:#fafafa;color:#282521;border:0;border-radius:1.5rem;text-align:left}
+.article-cover {position:relative;display:block;overflow:hidden;aspect-ratio:1.68;border-radius:.9rem;background:linear-gradient(145deg,#916951,#e2bea1)}
+.article-card:nth-child(2) .article-cover {background:linear-gradient(135deg,#233d77,#ab9caa)}
+.article-card:nth-child(3) .article-cover {background:linear-gradient(135deg,#657865,#d8cbb7)}
+.article-cover img {width:100%;height:100%;object-fit:cover}
+.article-overlay {position:absolute;inset:0;display:grid;place-items:center;background:#17141673;opacity:0;transition:opacity .25s}
+.article-action {display:inline-flex;align-items:center;color:white}
+.article-action > span {display:grid;place-items:center;background:var(--button-background);border-radius:999px;height:2.75rem;padding-inline:1.25rem}
+.article-action > span:last-child {width:2.75rem;padding:0;font-size:1.3rem}
+.article-card:hover .article-overlay,.article-card:focus-visible .article-overlay {opacity:1}
+.article-card:focus-visible {outline:3px solid #354ab1}
+.article-caption {display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:1.25rem .4rem .55rem}
+.article-caption strong {font-size:clamp(1.05rem,1.55vw,1.8rem);letter-spacing:-.045em}
+.article-caption > span {border-radius:999px;background:#ebebeb;padding:.35rem .7rem;font-size:.85rem}
+.article-dialog {margin:auto;width:min(90vw,600px);max-height:85vh;padding:2rem;background:#fafafa;color:#282521;border:0;border-radius:1.4rem;text-align:left}
+.article-dialog::backdrop {background:#161b2cb0}
+.article-dialog form {text-align:right}
+.article-dialog button {padding:.5rem 1rem;background:var(--button-background);color:white;border-radius:999px}
+.article-dialog h2 {font-size:2.3rem;margin:1rem 0}
+.article-dialog p {margin:1rem 0;color:#514d49}
+@media(max-width:760px){.articles-grid{grid-template-columns:1fr}}
+@media(hover:none){.article-overlay{opacity:1;background:transparent;align-items:end;justify-items:end;padding:.65rem}}

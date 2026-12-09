@@ -1,0 +1,484 @@
+[
+  {
+    "name": "Lead CRM",
+    "type": "B2B SaaS · Web and mobile",
+    "labels": [
+      "Leads",
+      "Quotations",
+      "Follow-ups"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/leadsystem-crm-screens.png",
+      "https://new-kishan-portfolio.vercel.app/images/lead-crm-dashboard.png"
+    ],
+    "desc": "A salesperson can open a lead, review the last conversation and schedule the next follow-up from the same record.",
+    "challenge": "The challenge was keeping customer details, quoted prices and follow-up dates together as a lead moved between people.",
+    "role": "I designed the Figma flows and coordinated the Flutter, Angular and backend handoff.",
+    "detail": "The lead list gives staff quick access to calling and email. Opening a record reveals the service, pricing and next contact date.",
+    "design": "The dashboard answers a team-level question about active leads and orders. The mobile view answers a personal one about whom to call next.",
+    "closing": "Keeping the next action beside the conversation gives the team a practical place to resume work.",
+    "color": "#c5d8b8",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/lead-crm-next-follow-up.svg",
+        "alt": "Lead CRM · Next follow-up (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Adrenalinq",
+    "type": "Sports · Tournament management",
+    "labels": [
+      "Tournaments",
+      "Teams",
+      "Matches"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/adrinoling-tournament.png"
+    ],
+    "desc": "A tournament platform connects player registration, live matches and team auctions.",
+    "challenge": "A local tournament has several audiences. A player following a match needs different information from an owner assembling a team.",
+    "role": "I designed the player journeys and coordinated work across the mobile apps and web dashboards.",
+    "detail": "Players enter through tournament registration and can follow matches. Organizers manage the competition while owners take part in player auctions.",
+    "design": "The tournament gives each role a shared point of reference, even when the actions available to them differ.",
+    "closing": "The public player experience illustrates one part of a larger operational product.",
+    "color": "#e8ad83",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/adrenalinq-team-registration.svg",
+        "alt": "Adrenalinq · Team registration (interface concept)"
+      },
+      {
+        "src": "/case-art/adrenalinq-match-schedule.svg",
+        "alt": "Adrenalinq · Match schedule (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "EVM Care",
+    "type": "Healthcare · CRM",
+    "labels": [
+      "Patients",
+      "Appointments",
+      "Records"
+    ],
+    "images": [],
+    "desc": "A clinical workspace brings appointments, prescriptions and medical history into the patient record.",
+    "challenge": "A clinician preparing for a visit needs the appointment and the history behind it.",
+    "role": "My design work covered clinical workflows, patient summaries and doctor verification.",
+    "detail": "The appointment leads into the patient record, where prescriptions and uploaded documents give the visit context.",
+    "design": "Doctor verification serves an administrative task, while the clinical dashboard supports patient care.",
+    "closing": "Using the patient as the reference point connects scheduling with the work that follows.",
+    "color": "#b9c8ee",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/evm-care-patient-workspace.svg",
+        "alt": "EVM Care · Patient workspace (interface concept)"
+      },
+      {
+        "src": "/case-art/evm-care-appointment-list.svg",
+        "alt": "EVM Care · Appointment list (interface concept)"
+      },
+      {
+        "src": "/case-art/evm-care-visit-timeline.svg",
+        "alt": "EVM Care · Visit timeline (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "RK Credit First",
+    "type": "Fintech · Mobile",
+    "labels": [
+      "Cards",
+      "Applications",
+      "Status"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/rk-credit-first.png"
+    ],
+    "desc": "A mobile card experience takes applicants from comparing credit cards to checking the status of an application.",
+    "challenge": "Discovering a card and following up on an application are separate tasks that often bring people back to the same app.",
+    "role": "I mapped the application flow in Figma and designed screens for the Flutter and backend team.",
+    "detail": "The user browses cards, opens the details, applies and gets a confirmation. A status shortcut provides a way back after submission.",
+    "design": "Recognizable card artwork helps people distinguish offers while consistent actions keep the application steps familiar.",
+    "closing": "Giving status its own entry point makes the product useful after the application is sent.",
+    "color": "#d7c4e9",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/rk-credit-first-explore-cards.svg",
+        "alt": "RK Credit First · Explore cards (interface concept)"
+      },
+      {
+        "src": "/case-art/rk-credit-first-application-progress.svg",
+        "alt": "RK Credit First · Application progress (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Nubia Parking",
+    "type": "Parking operations · Mobile",
+    "labels": [
+      "Entries",
+      "Slots",
+      "Collections"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/nubia-parking-screens.png"
+    ],
+    "desc": "A guard-facing mobile app tracks vehicles entering and leaving a car park, open slots and daily collections.",
+    "challenge": "At the gate, a guard needs to know whether there is space before recording the next vehicle.",
+    "role": "I designed mobile workflows around vehicle entry, exit and the collection record.",
+    "detail": "Entry and exit scanning connect each vehicle movement with the available-slot view.",
+    "design": "The daily collection view groups transactions around the shift, while the gate flow deals with one vehicle at a time.",
+    "closing": "Occupancy and collections tell two different stories about the same parking operation.",
+    "color": "#e3d8a9",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/nubia-parking-slot-availability.svg",
+        "alt": "Nubia Parking · Slot availability (interface concept)"
+      },
+      {
+        "src": "/case-art/nubia-parking-shift-collections.svg",
+        "alt": "Nubia Parking · Shift collections (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Sports Ground Management App",
+    "type": "Sports booking · Mobile",
+    "labels": [
+      "Venues",
+      "Sports",
+      "Time slots"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/sports-ground/Dribbble%20shot%20-%2023.png",
+      "https://new-kishan-portfolio.vercel.app/images/sports-ground/Day-1%20Sport%20ground%20book%20app.png"
+    ],
+    "desc": "Players can find a nearby ground for their sport, check available times and book a slot on their phone.",
+    "challenge": "A suitable ground is only useful if it is free when the team wants to play.",
+    "role": "For this solo design challenge I mapped the booking journey and built the mobile screens in Figma.",
+    "detail": "The flow moves from nearby venues to ground details, sport selection and an available time.",
+    "design": "Making availability part of venue selection helps players decide before they commit to a booking.",
+    "closing": "The booked slot is the unit the player cares about. It connects the venue, sport and time in one decision.",
+    "color": "#c2daca",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/sports-ground-management-app-choose-a-time-slot.svg",
+        "alt": "Sports Ground Management App · Choose a time slot (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Investment Multi Portfolio Management App",
+    "type": "Investment tracking · Mobile",
+    "labels": [
+      "Portfolios",
+      "Allocation",
+      "IPOs"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/investment-multi-portfolio/investment-cover.png",
+      "https://new-kishan-portfolio.vercel.app/images/investment-multi-portfolio/investment-dashboard.png"
+    ],
+    "desc": "A mobile dashboard brings holdings, asset allocation, IPO updates and family portfolios into a common view.",
+    "challenge": "An investor tracking stocks, funds, bonds and gold can lose the overall picture across separate accounts.",
+    "role": "I designed this dashboard as a solo product design exercise in the UI challenge.",
+    "detail": "The overview shows the portfolio mix before the user explores an asset class or checks an IPO update.",
+    "design": "The dark interface gives allocation charts visual priority and keeps the account context close to the figures.",
+    "closing": "Reading a total starts with knowing whose holdings it includes. That distinction matters in a family portfolio.",
+    "color": "#c6d5e4",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/investment-multi-portfolio-management-app-ipo-watchlist.svg",
+        "alt": "Investment Multi Portfolio Management App · IPO watchlist (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Health Document Management App",
+    "type": "Health records · Mobile",
+    "labels": [
+      "Prescriptions",
+      "Reports",
+      "Family"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/health-document-management/health-document-cover.png",
+      "https://new-kishan-portfolio.vercel.app/images/health-document-management/health-dashboard.png"
+    ],
+    "desc": "A mobile record organizer gives patients and families a place to find prescriptions, lab reports and a QR health identity.",
+    "challenge": "Finding a specific prescription during an appointment is difficult when medical papers and files are scattered.",
+    "role": "I designed the patient-facing concept in Figma during the UI challenge.",
+    "detail": "The dashboard brings the main document types together and provides access to records for family members.",
+    "design": "A QR identity offers a distinct sharing entry point alongside everyday browsing.",
+    "closing": "The design centers on retrieving the right person's record when it is needed.",
+    "color": "#c5d8b8",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/health-document-management-app-family-records.svg",
+        "alt": "Health Document Management App · Family records (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Indian Panorama Chelsea",
+    "type": "Restaurant · Responsive website",
+    "labels": [
+      "Dining",
+      "Photography",
+      "Reservations"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/indian-panorama-chelsea/indian-panorama-chelsea-1.png",
+      "https://new-kishan-portfolio.vercel.app/images/indian-panorama-chelsea/indian-panorama-chelsea-2.png",
+      "https://new-kishan-portfolio.vercel.app/images/indian-panorama-chelsea/indian-panorama-chelsea-3.png"
+    ],
+    "desc": "A restaurant website introduces the dining experience through photography and gives guests a clear route to reserve a table.",
+    "challenge": "Guests want a sense of the room and the food before choosing where to spend an evening.",
+    "role": "I developed the responsive visual concept over three days using Figma and Photoshop.",
+    "detail": "Large photographs establish the mood, with generous spacing and restrained typography around the restaurant story.",
+    "design": "The reservation action gives someone who has already decided a direct route through the site.",
+    "closing": "The imagery helps guests choose the restaurant. The booking flow helps them act on that choice.",
+    "color": "#e8ad83",
+    "caseIllustrations": []
+  },
+  {
+    "name": "StayEase",
+    "type": "Hotel booking · Mobile",
+    "labels": [
+      "Discovery",
+      "Comparison",
+      "Reservations"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/stayease/stayease-1.png",
+      "https://new-kishan-portfolio.vercel.app/images/stayease/stayease-2.png"
+    ],
+    "desc": "StayEase lets travelers explore hotels, compare stays and carry a choice through to reservation confirmation.",
+    "challenge": "Choosing accommodation involves browsing broadly and then narrowing down to a single stay.",
+    "role": "I designed the mobile experience in Figma as a two-day product design exercise.",
+    "detail": "The screens follow a traveler from onboarding through discovery and comparison to the final reservation.",
+    "design": "Photography helps travelers explore, while a consistent layout supports comparison between properties.",
+    "closing": "A clear confirmation gives the booking journey a definite end.",
+    "color": "#b9c8ee",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/stayease-reservation-review.svg",
+        "alt": "StayEase · Reservation review (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Movie & Live Shows Booking App",
+    "type": "Entertainment · Mobile",
+    "labels": [
+      "Shows",
+      "Seats",
+      "Tickets"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/movie-live-shows/movie-booking-2.png",
+      "https://new-kishan-portfolio.vercel.app/images/movie-live-shows/movie-booking-3.png",
+      "https://new-kishan-portfolio.vercel.app/images/movie-live-shows/movie-booking-4.png"
+    ],
+    "desc": "A ticketing app takes moviegoers and live-event audiences from choosing a showtime to holding a digital ticket.",
+    "challenge": "Film screenings, concerts and comedy shows offer different choices but all require a time and a ticket.",
+    "role": "I designed the mobile booking concept in Figma over two days.",
+    "detail": "The flow connects event discovery, showtime comparison, seat selection and ticket delivery.",
+    "design": "A seat choice belongs to a particular performance, so the show and time establish context before seat selection.",
+    "closing": "The digital ticket gives the visitor something useful to return to at the venue.",
+    "color": "#d7c4e9",
+    "caseIllustrations": []
+  },
+  {
+    "name": "Stellar UI",
+    "type": "Design systems · Responsive website",
+    "labels": [
+      "Components",
+      "Examples",
+      "Trial"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/stellar-ui/image.png",
+      "https://new-kishan-portfolio.vercel.app/images/stellar-ui/stellar-ui-1.png",
+      "https://new-kishan-portfolio.vercel.app/images/stellar-ui/stellar-ui-2.png"
+    ],
+    "desc": "A landing page introduces a UI component library through examples and leads interested designers toward a free trial.",
+    "challenge": "A library has to demonstrate what its components look like before a designer can assess their fit.",
+    "role": "I developed the landing page concept in Figma over three days.",
+    "detail": "Component previews sit within a dark layout with soft gradients and translucent surfaces.",
+    "design": "Product examples explain the offer, while social proof supports the decision to try the library.",
+    "closing": "The page puts the design system itself on display as the main reason to explore it.",
+    "color": "#e3d8a9",
+    "caseIllustrations": []
+  },
+  {
+    "name": "Agency Hub",
+    "type": "Recruitment · Corporate website",
+    "labels": [
+      "Jobs",
+      "Internships",
+      "Placements"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/agency-hub/image.png",
+      "https://new-kishan-portfolio.vercel.app/images/agency-hub/Day-2%20Agency%20Website2.png"
+    ],
+    "desc": "A recruitment agency website gives candidates routes to jobs and internships and introduces employers to the agency's services.",
+    "challenge": "Candidates arrive looking for an opening. Employers arrive looking for recruitment support.",
+    "role": "I designed the corporate website concept in a two-day Figma exercise.",
+    "detail": "Openings, internships, services and placement stories have distinct places in the page hierarchy.",
+    "design": "Placement stories give context to the agency's work before visitors choose a service or opportunity.",
+    "closing": "Clear labels let each audience recognize where to begin.",
+    "color": "#c2daca",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/agency-hub-placement-stories.svg",
+        "alt": "Agency Hub · Placement stories (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Saral Vepar",
+    "type": "Retail operations · Mobile",
+    "labels": [
+      "Inventory",
+      "Billing",
+      "Expenses"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/saral-vepar/day-3%20saral%20vepar.png"
+    ],
+    "desc": "Saral Vepar brings stock, billing, sales and expenses together for a small business owner.",
+    "challenge": "A sale affects both the bill and the remaining stock. Managing each separately makes the day harder to review.",
+    "role": "I designed the mobile inventory and sales concept around recurring shop tasks.",
+    "detail": "The dashboard groups inventory, billing and expenses and gives reports a separate place.",
+    "design": "Recording a transaction and reviewing the day's activity need different levels of detail.",
+    "closing": "Keeping the daily tools together gives the owner a single starting point for running the shop.",
+    "color": "#c6d5e4",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/saral-vepar-create-a-bill.svg",
+        "alt": "Saral Vepar · Create a bill (interface concept)"
+      },
+      {
+        "src": "/case-art/saral-vepar-expense-journal.svg",
+        "alt": "Saral Vepar · Expense journal (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "CRM System",
+    "type": "Sales dashboard · Responsive web",
+    "labels": [
+      "Customers",
+      "Invoices",
+      "Analytics"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/leadsystem-crm-challenge/leadsystem-crm-6.png",
+      "https://new-kishan-portfolio.vercel.app/images/leadsystem-crm-challenge/leadsystem-crm-3.png",
+      "https://new-kishan-portfolio.vercel.app/images/leadsystem-crm-challenge/leadsystem-crm-4.png"
+    ],
+    "desc": "A responsive dashboard concept connects customer records, quotations and invoices with a view of sales activity.",
+    "challenge": "Sales information spread across spreadsheets makes it difficult to follow the customer journey.",
+    "role": "This was a two-day solo Figma challenge focused on the dashboard experience.",
+    "detail": "The workspace brings leads, customers and sales documents together with reporting and analytics.",
+    "design": "Individual records support follow-up work, while the dashboard summarizes activity across customers.",
+    "closing": "This concept explores how a sales team can move between a single transaction and the wider pipeline.",
+    "color": "#c5d8b8",
+    "caseIllustrations": []
+  },
+  {
+    "name": "WorkHub",
+    "type": "Workspace booking · Mobile",
+    "labels": [
+      "Spaces",
+      "Amenities",
+      "Bookings"
+    ],
+    "images": [
+      "https://new-kishan-portfolio.vercel.app/images/workhub-coworking.png"
+    ],
+    "desc": "WorkHub helps people compare shared desks, meeting rooms and private cabins before booking a workspace.",
+    "challenge": "A space can be nearby and still be wrong for a meeting. Capacity, amenities and price all shape the decision.",
+    "role": "I led product design and worked with a Flutter developer and a backend developer on the booking journey.",
+    "detail": "The prototype moves from location search to a listing, space details, space type and confirmation.",
+    "design": "Listing cards surface ratings, location and capacity. The detail view gives amenities and pricing more room.",
+    "closing": "Distinguishing a desk from a meeting room early helps people compare options that fit the same need.",
+    "color": "#e8ad83",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/workhub-compare-amenities.svg",
+        "alt": "WorkHub · Compare amenities (interface concept)"
+      },
+      {
+        "src": "/case-art/workhub-booking-review.svg",
+        "alt": "WorkHub · Booking review (interface concept)"
+      }
+    ]
+  },
+  {
+    "name": "Starbucks Dashboard",
+    "type": "Retail analytics · Power BI",
+    "labels": [
+      "Sales",
+      "Products",
+      "Stores"
+    ],
+    "images": [],
+    "desc": "A Power BI report for exploring Starbucks sales across products and stores.",
+    "challenge": "An overall sales figure gives little context about which products or locations contribute to it.",
+    "role": "I organized the retail sales data into an interactive Power BI report.",
+    "detail": "The report supports exploring sales with product and store context.",
+    "design": "The product and store perspectives offer different ways to investigate the same total.",
+    "closing": "The dashboard gives a reader a starting point for a more specific retail question.",
+    "color": "#b9c8ee",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/starbucks-dashboard-sales-overview.svg",
+        "alt": "Starbucks Dashboard · Sales overview (illustrative data)"
+      },
+      {
+        "src": "/case-art/starbucks-dashboard-product-comparison.svg",
+        "alt": "Starbucks Dashboard · Product comparison (illustrative data)"
+      },
+      {
+        "src": "/case-art/starbucks-dashboard-store-comparison.svg",
+        "alt": "Starbucks Dashboard · Store comparison (illustrative data)"
+      }
+    ]
+  },
+  {
+    "name": "Uber Dashboard",
+    "type": "Trip analytics · Power BI",
+    "labels": [
+      "Trips",
+      "Activity",
+      "Trends"
+    ],
+    "images": [],
+    "desc": "An interactive Power BI report for exploring Uber trip activity and trends.",
+    "challenge": "A collection of trip records becomes easier to interpret when individual trips can be viewed together.",
+    "role": "I built the report in Power BI to explore the trip dataset.",
+    "detail": "The overview brings trip activity together for comparison.",
+    "design": "A trend view lets a reader move from the overall activity to patterns worth examining.",
+    "closing": "The report focuses on what the trip data shows and leaves the interpretation with the reader.",
+    "color": "#d7c4e9",
+    "caseIllustrations": [
+      {
+        "src": "/case-art/uber-dashboard-trips-by-day.svg",
+        "alt": "Uber Dashboard · Trips by day (illustrative data)"
+      },
+      {
+        "src": "/case-art/uber-dashboard-trip-activity.svg",
+        "alt": "Uber Dashboard · Trip activity (illustrative data)"
+      },
+      {
+        "src": "/case-art/uber-dashboard-weekly-trend.svg",
+        "alt": "Uber Dashboard · Weekly trend (illustrative data)"
+      }
+    ]
+  }
+]

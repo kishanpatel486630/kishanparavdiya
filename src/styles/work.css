@@ -1,0 +1,108 @@
+﻿header { position: relative; }
+
+.selected-work {
+  padding: 0 var(--portfolio-gutter) clamp(4rem, 8vw, 9rem);
+  background: var(--portfolio-paper);
+  color: var(--portfolio-ink);
+}
+
+.selected-work__heading {
+  text-align: center;
+  padding-bottom: clamp(2rem, 4.5vw, 5rem);
+}
+
+.selected-work__heading .portfolio-about__label { justify-content: center; }
+
+.selected-work__heading h2 {
+  margin: 1.35rem 0 0;
+  font-size: clamp(2.25rem, 3.5vw, 4.2rem);
+  line-height: 1.06;
+}
+
+.selected-work__list { display: grid; gap: clamp(1rem, 1.5vw, 1.75rem); }
+
+.selected-work__card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  grid-template-areas: "title number" "copy visual";
+  align-items: end;
+  gap: clamp(1.1rem, 2.1vw, 2.5rem) clamp(1.5rem, 8vw, 10rem);
+  border-radius: 1.6rem;
+  padding: clamp(1.25rem, 2.2vw, 2.6rem);
+  background: #fafafa;
+  border: 1px solid #d7d7d7;
+  transition: background-color .3s ease, border-color .3s ease, box-shadow .3s ease, transform .3s ease;
+}
+
+.selected-work__card h3 {
+  grid-area: title;
+  align-self: center;
+  font-size: clamp(1.65rem, 2.3vw, 2.8rem);
+  line-height: 1.12;
+}
+
+.selected-work__number {
+  grid-area: number;
+  justify-self: end;
+  color: #8a8a8a;
+  transition: color .3s ease;
+  font-size: clamp(2rem, 3.6vw, 4.5rem);
+  font-weight: 650;
+  letter-spacing: -.07em;
+  line-height: 1;
+}
+
+.selected-work__copy { grid-area: copy; }
+
+.selected-work__copy p {
+  max-width: 35ch;
+  margin-bottom: clamp(1.25rem, 2.4vw, 2.8rem);
+  color: #354061;
+  font-size: clamp(1rem, 1.1vw, 1.25rem);
+}
+
+.selected-work__visual {
+  grid-area: visual;
+  border-radius: 1.25rem;
+  overflow: hidden;
+}
+
+.selected-work__visual .mock { aspect-ratio: 1.18; }
+
+
+
+
+
+
+
+
+
+
+.selected-work__card:focus-within {
+  background: #fff;
+  border-color: #bcbcbc;
+}
+.selected-work__card:focus-within .selected-work__number { color: #111; }
+
+@media (hover: hover) {
+  .selected-work__card:hover {
+    background: #fff;
+    border-color: #bcbcbc;
+    box-shadow: 0 12px 28px #1111;
+  }
+
+  .selected-work__card:hover .selected-work__number { color: #111; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .selected-work__card:hover { transform: translateY(-4px); }
+    .selected-work__card:hover .mock-window { transform: rotate(0) scale(1.04); }
+  }
+}
+
+@media (max-width: 680px) {
+  .selected-work__card {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "title number" "visual visual" "copy copy";
+    gap: 1.1rem;
+  }
+}
